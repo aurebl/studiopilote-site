@@ -114,6 +114,7 @@ Seul changement de style : les polices. Inter devient **Geist** et DM Serif Disp
 - Espacement des lettres des titres : −0,02 em à toutes les tailles.
 - Liens sur le nom des sources (Havas Market, YouGov), ouverts dans un nouvel onglet avec `rel="noopener"`.
 - Balise title gardée telle quelle.
+- Page d'accueil v2 (18/12/2026) : titres des cartes « Comment ça marche ? » en Geist Serif 28 px (24 px sur tablette), menu masqué sous 810 px (logo et bouton « Score gratuit » seulement).
 
 ## 2. Polices
 
