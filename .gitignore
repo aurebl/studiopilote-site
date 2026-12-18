@@ -1,0 +1,5 @@
+# Fichiers sources privés : jamais publiés
+reference/
+
+# Système
+.DS_Store
