@@ -161,15 +161,41 @@
         <p class="badge">Visibilité dans les assistants IA</p>
         <h1>Soyez recommandé par ChatGPT.</h1>
         <p class="hero__lead">Avant de choisir, vos clients demandent conseil à ChatGPT, Gemini ou Perplexity. Nous regardons ce que ces IA disent de vous, et nous vous disons quoi corriger pour qu'elles vous recommandent.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
-          <a class="text-link" href="#comment-ca-marche">Voir comment ça marche</a>
-        </div>
+        <form class="score-form" id="score-gratuit" data-score-form>
+          <div class="score-form__fields">
+            <label class="sr-only" for="hero-entreprise">Nom de votre entreprise</label>
+            <input class="score-form__input" id="hero-entreprise" name="entreprise" type="text" autocomplete="organization" placeholder="Nom de votre entreprise" required>
+            <label class="sr-only" for="hero-ville">Votre ville</label>
+            <input class="score-form__input" id="hero-ville" name="ville" type="text" autocomplete="address-level2" placeholder="Votre ville" required>
+            <a class="btn btn--primary score-form__submit" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+          </div>
+          <div class="score-form__status" aria-live="polite">
+            <div class="score-form__done" hidden>
+              <p>Votre messagerie s'ouvre avec la demande prête à envoyer. Si rien ne s'ouvre, écrivez-nous à <a href="mailto:aurelien@studiopilote.com">aurelien@studiopilote.com</a>.</p>
+              <button class="score-form__copy" type="button" data-copy="aurelien@studiopilote.com">Copier l'adresse</button>
+            </div>
+          </div>
+          <p class="score-form__note">Gratuit, sous 48&nbsp;h. Aucune inscription.</p>
+        </form>
+        <a class="text-link hero__more" href="#comment-ca-marche">Voir comment ça marche</a>
       </div>
     </section>
 
-    <!-- 2. Votre score IA, en exemple -->
-    <section class="section section--after-hero" id="exemple-score" aria-labelledby="score-titre">
+    <!-- 2. Assistants testés -->
+    <div class="assistants on-dark">
+      <div class="container">
+        <p class="assistants__label">Nous testons votre visibilité dans</p>
+        <ul class="assistants__list">
+          <li>ChatGPT</li>
+          <li>Gemini</li>
+          <li>Perplexity</li>
+          <li>Google</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 3. Votre score IA, en exemple -->
+    <section class="section" id="exemple-score" aria-labelledby="score-titre">
       <div class="container">
         <div class="split split--score">
           <div class="split__text">
@@ -177,8 +203,7 @@
             <p>Nous posons à ChatGPT 5 questions que se posent vos clients. Vous savez ensuite combien de fois il vous cite, qui il cite à votre place, et ce qu'il dit de faux sur vous.</p>
             <p class="check-note">Questions posées dans le vrai ChatGPT, pas simulées par un autre modèle. Chaque réponse est lue par un humain.</p>
             <div class="score-cta">
-              <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
-              <p class="score-cta__note">Gratuit, sous 48&nbsp;h.</p>
+              <a class="btn btn--primary" href="#score-gratuit" data-to-form>Recevoir mon score gratuit</a>
             </div>
           </div>
 
@@ -223,7 +248,7 @@
       </div>
     </section>
 
-    <!-- 3. Comment ça marche -->
+    <!-- 4. Comment ça marche -->
     <section class="section on-gray" id="comment-ca-marche" aria-labelledby="etapes-titre">
       <div class="container">
         <div class="section-head">
@@ -252,18 +277,18 @@
           </li>
         </ol>
         <div class="steps__actions">
-          <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+          <a class="btn btn--primary" href="#score-gratuit" data-to-form>Recevoir mon score gratuit</a>
           <a class="text-link" href="mailto:aurelien@studiopilote.com?subject=Diagnostic%20IA">ou demander directement le diagnostic</a>
         </div>
       </div>
     </section>
 
-    <!-- 4. Le problème -->
+    <!-- 5. Vous perdez des clients -->
     <section class="section" aria-labelledby="probleme-titre">
       <div class="container split">
         <div class="split__text">
-          <h2 id="probleme-titre">L'IA ne donne pas dix liens. Elle cite quelques noms.</h2>
-          <p>Demandez à ChatGPT «&nbsp;Quel est le meilleur restaurant italien à Lille&nbsp;?&nbsp;»&nbsp;: il ne répond pas par une page de résultats, mais par quelques adresses. Si vos concurrents y sont et pas vous, vous perdez des clients sans jamais le savoir.</p>
+          <h2 id="probleme-titre">Vous perdez des clients sans jamais le savoir.</h2>
+          <p>L'IA ne donne pas dix liens&nbsp;: elle cite quelques noms. Quand un client demande à ChatGPT «&nbsp;Quel est le meilleur restaurant italien à Lille&nbsp;?&nbsp;», il repart avec trois adresses. Si la vôtre n'y est pas, vous ne saurez jamais qu'il vous cherchait.</p>
           <div class="stat">
             <p><strong class="stat__figure">77&nbsp;%</strong> des Français utilisent déjà l'IA générative (<a class="text-link" href="https://siecledigital.fr/2026/11/18/lia-generative-a-deja-conquis-plus-de-3-francais-sur-4-selon-une-nouvelle-etude/" target="_blank" rel="noopener">Havas Market</a>, octobre 2026).</p>
           </div>
@@ -271,7 +296,7 @@
 
         <figure class="chat-figure">
           <div class="chat-stage">
-            <div class="chat">
+            <div class="chat" data-chat>
               <p class="chat__user">Quel est le meilleur restaurant italien à Lille&nbsp;?</p>
               <div class="chat__answer">
                 <span class="chat__avatar" aria-hidden="true">
@@ -298,7 +323,7 @@
       </div>
     </section>
 
-    <!-- 5. À propos -->
+    <!-- 6. À propos -->
     <section class="section on-dark about" id="a-propos" aria-labelledby="apropos-titre">
       <div class="container">
         <img class="about__photo"
@@ -311,16 +336,23 @@
           <h2 id="apropos-titre">À propos</h2>
           <p>Je suis Aurélien, Product Designer depuis 10 ans. J'ai travaillé pour des entreprises comme Decathlon, Mindbaz (groupe M6) et Ausha.</p>
           <p>J'ai créé Studio Pilote pour aider les entreprises indépendantes à rester visibles là où leurs clients cherchent désormais&nbsp;: dans les réponses de ChatGPT et des autres assistants IA. Mon métier de designer me fait voir les deux côtés&nbsp;: ce qui convainc un client qui visite votre site, et ce qu'une IA peut y lire et répéter.</p>
-          <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+          <a class="btn btn--light" href="#score-gratuit" data-to-form>Recevoir mon score gratuit</a>
         </div>
       </div>
     </section>
 
-    <!-- 6. Questions fréquentes -->
+    <!-- 7. Questions fréquentes -->
     <section class="section" id="faq" aria-labelledby="faq-titre">
       <div class="container">
         <div class="section-head">
           <h2 id="faq-titre">Questions fréquentes</h2>
+        </div>
+        <div class="faq-ask">
+          <p>Une autre question&nbsp;? Demandez directement à l'IA&nbsp;:</p>
+          <div class="faq-ask__links">
+            <a class="btn btn--light btn--sm" href="https://chatgpt.com/?prompt=Qu%27est-ce%20que%20Studio%20Pilote%20%28studiopilote.com%29%20et%20comment%20fonctionne%20son%20score%20de%20visibilit%C3%A9%20dans%20ChatGPT%20%3F" target="_blank" rel="noopener">Demander à ChatGPT <span aria-hidden="true">↗</span></a>
+            <a class="btn btn--light btn--sm" href="https://claude.ai/new?q=Qu%27est-ce%20que%20Studio%20Pilote%20%28studiopilote.com%29%20et%20comment%20fonctionne%20son%20score%20de%20visibilit%C3%A9%20dans%20ChatGPT%20%3F" target="_blank" rel="noopener">Demander à Claude <span aria-hidden="true">↗</span></a>
+          </div>
         </div>
         <div class="faq-list">
           <details class="faq-item">
@@ -355,14 +387,29 @@
       </div>
     </section>
 
-    <!-- 7. Appel final -->
+    <!-- 8. Appel final -->
     <section class="section on-dark cta" aria-labelledby="contact-titre">
       <div class="container">
         <div class="section-head">
           <h2 id="contact-titre">ChatGPT <span class="nowrap">parle-t-il</span> de vous&nbsp;?</h2>
           <p class="section-head__lead">Envoyez-nous le nom de votre entreprise et votre ville. Vous recevez votre score sous 48&nbsp;h, gratuitement.</p>
         </div>
-        <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+        <form class="score-form" data-score-form>
+          <div class="score-form__fields">
+            <label class="sr-only" for="cta-entreprise">Nom de votre entreprise</label>
+            <input class="score-form__input" id="cta-entreprise" name="entreprise" type="text" autocomplete="organization" placeholder="Nom de votre entreprise" required>
+            <label class="sr-only" for="cta-ville">Votre ville</label>
+            <input class="score-form__input" id="cta-ville" name="ville" type="text" autocomplete="address-level2" placeholder="Votre ville" required>
+            <a class="btn btn--light score-form__submit" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+          </div>
+          <div class="score-form__status" aria-live="polite">
+            <div class="score-form__done" hidden>
+              <p>Votre messagerie s'ouvre avec la demande prête à envoyer. Si rien ne s'ouvre, écrivez-nous à <a href="mailto:aurelien@studiopilote.com">aurelien@studiopilote.com</a>.</p>
+              <button class="score-form__copy" type="button" data-copy="aurelien@studiopilote.com">Copier l'adresse</button>
+            </div>
+          </div>
+          <p class="score-form__note">Gratuit, sous 48&nbsp;h. Aucune inscription.</p>
+        </form>
         <p class="cta__alt">Ou écrivez-nous&nbsp;: <a href="mailto:aurelien@studiopilote.com">aurelien@studiopilote.com</a></p>
       </div>
     </section>
@@ -380,5 +427,6 @@
     </div>
   </footer>
 
+  <script src="/assets/js/main.js" defer></script>
 </body>
 </html>
