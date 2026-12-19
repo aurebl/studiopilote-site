@@ -301,11 +301,19 @@ strong { font-weight: var(--fw-semibold); }
   opacity: .85;
 }
 
-.hero h1 { max-width: 900px; margin: 16px auto 0; }
+.hero__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 72px;
+  text-align: left;
+}
+
+.hero h1 { max-width: 900px; margin-top: 16px; }
 
 .hero__lead {
   max-width: 720px;
-  margin: 24px auto 0;
+  margin-top: 24px;
   font-size: var(--fs-lead);
   line-height: var(--lh-lead);
   color: var(--color-zinc-600);
@@ -315,12 +323,106 @@ strong { font-weight: var(--fw-semibold); }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
   gap: 16px 28px;
   margin-top: 40px;
 }
 
 .hero__actions .text-link { font-weight: var(--fw-medium); }
+
+.hero__note {
+  margin-top: 16px;
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  letter-spacing: var(--ls-small);
+  color: var(--color-zinc-600);
+}
+
+/* Carte « score » dessinée en HTML et CSS */
+.score-card {
+  justify-self: end;
+  width: 100%;
+  max-width: 420px;
+  padding: 28px;
+  background: var(--color-white);
+  border-radius: var(--radius-card);
+  box-shadow: 0 24px 48px -24px rgba(0, 0, 0, .18), 0 0 0 1px var(--color-zinc-200);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  letter-spacing: var(--ls-small);
+}
+
+.score-card__tag {
+  display: inline-block;
+  padding: 2px 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
+  background:
+    linear-gradient(var(--color-white), var(--color-white)) padding-box,
+    var(--gradient-pastel) border-box;
+  font-size: var(--fs-caption);
+  font-weight: var(--fw-medium);
+}
+
+.score-card__name {
+  margin-top: 20px;
+  font-weight: var(--fw-semibold);
+}
+
+.score-card__score {
+  display: grid;
+  gap: 4px;
+  margin-top: 8px;
+  padding-bottom: 20px;
+  border-bottom: 1px dashed var(--color-zinc-300);
+}
+
+.score-card__figure {
+  font-family: var(--font-serif);
+  font-weight: var(--fw-heading);
+  font-synthesis: none;
+  font-size: var(--fs-numeral);
+  line-height: var(--lh-numeral);
+  letter-spacing: var(--ls-numeral);
+}
+
+.score-card__figure span { color: var(--color-zinc-500); }
+
+.score-card__sub { color: var(--color-zinc-600); }
+
+.score-card__block { margin-top: 20px; }
+.score-card__label { color: var(--color-zinc-600); }
+
+.score-card__list { display: grid; gap: 6px; margin-top: 8px; }
+.score-card__list li { font-weight: var(--fw-medium); }
+
+.score-card__error {
+  margin-top: 20px;
+  padding: 12px 16px;
+  background: var(--color-zinc-50);
+  border-radius: 14px;
+}
+
+.score-card__foot {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-zinc-200);
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  letter-spacing: var(--ls-caption);
+  color: var(--color-zinc-500);
+}
+
+/* Noms fictifs, rendus illisibles. Le texte est en CSS pour ne pas être lu comme du contenu. */
+.blur {
+  display: inline-block;
+  vertical-align: bottom;
+  filter: blur(5px);
+  user-select: none;
+  pointer-events: none;
+}
+.blur--a::before { content: "Fenzoli"; }
+.blur--b::before { content: "Osteria Marbello"; }
+.blur--c::before { content: "Cucina Darsetti"; }
 
 /* ---------- Le problème : texte à gauche, visuel à droite ---------- */
 
@@ -330,8 +432,6 @@ strong { font-weight: var(--fw-semibold); }
   align-items: center;
   gap: 80px;
 }
-
-.section--after-hero { padding-top: calc(var(--section-y) * .6); }
 
 .split h2 { margin-bottom: 24px; }
 .split__text > p { color: var(--color-zinc-600); }
@@ -520,6 +620,26 @@ strong { font-weight: var(--fw-semibold); }
 .plan__body { color: var(--color-zinc-600); }
 .plan__body .checklist { color: var(--color-black); }
 .plan__guarantee { margin-top: 24px; }
+
+.plan__note {
+  position: relative;
+  margin-top: 16px;
+  padding-left: 24px;
+  font-size: var(--fs-caption);
+  line-height: var(--lh-caption);
+  letter-spacing: var(--ls-caption);
+  color: var(--color-zinc-600);
+}
+
+.plan__note::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2px;
+  width: 15px;
+  height: 15px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
+}
 .plan__guarantee strong { color: var(--color-black); }
 
 .plan .btn { align-self: end; width: 100%; margin-top: 32px; }
@@ -546,6 +666,58 @@ strong { font-weight: var(--fw-semibold); }
   height: 18px;
   background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12.5l5 5L20 6.5'/%3E%3C/svg%3E") center / contain no-repeat;
 }
+
+/* Ce que le score mesure, et ses limites */
+.limits {
+  margin-top: 64px;
+  padding: 40px;
+  border: 1px solid var(--color-zinc-300);
+  border-radius: var(--radius-card);
+}
+
+.limits h3 {
+  font-size: var(--fs-card-title);
+  line-height: var(--lh-card-title);
+}
+
+.limits__cols {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 40px 56px;
+  margin-top: 32px;
+}
+
+.limits h4 {
+  margin: 0 0 16px;
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}
+
+.limits li { color: var(--color-zinc-600); }
+
+.dashlist { display: grid; gap: 12px; }
+.dashlist li { position: relative; padding-left: 30px; }
+.dashlist li::before {
+  content: "";
+  position: absolute;
+  left: 3px;
+  top: 11px;
+  width: 12px;
+  height: 2px;
+  background: var(--color-zinc-500);
+}
+
+.limits__method {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px dashed var(--color-zinc-300);
+  font-size: var(--fs-small);
+  line-height: var(--lh-small);
+  letter-spacing: var(--ls-small);
+  color: var(--color-zinc-600);
+}
+
+.limits__method strong { color: var(--color-black); font-weight: var(--fw-medium); }
 
 /* ---------- À propos ---------- */
 
@@ -692,6 +864,12 @@ strong { font-weight: var(--fw-semibold); }
 
 @media (max-width: 999.98px) {
   .split { grid-template-columns: 1fr; }
+  .hero__grid { grid-template-columns: 1fr; gap: 56px; text-align: center; }
+  .hero h1, .hero__lead { margin-inline: auto; }
+  .hero__actions { justify-content: center; }
+  .score-card { justify-self: center; text-align: left; }
+  .limits { max-width: 600px; margin-inline: auto; }
+  .limits__cols { grid-template-columns: 1fr; }
   .plans { grid-template-columns: 1fr; row-gap: var(--grid-gap); max-width: 600px; margin-inline: auto; }
   .plan { display: flex; flex-direction: column; grid-row: auto; }
   .plan .btn { margin-top: 32px; }
@@ -705,6 +883,8 @@ strong { font-weight: var(--fw-semibold); }
   .chat-stage { padding: 16px; border-radius: var(--radius-md); }
   .chat { padding: 16px; }
   .plan { padding: 32px 24px 24px; }
+  .score-card { padding: 24px; }
+  .limits { margin-top: 48px; padding: 32px 24px; }
   .about .container { grid-template-columns: 1fr; gap: 48px; }
   .about__photo { max-width: 440px; }
   .faq-item summary { padding: 24px 0; }

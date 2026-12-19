@@ -61,7 +61,7 @@
       {
         "@type": "Offer",
         "name": "Score IA",
-        "description": "Nous posons à ChatGPT 5 questions que se posent vos clients. Vous recevez sous 48 h votre score sur 5, et les noms cités à votre place.",
+        "description": "Nous posons à ChatGPT 5 questions que se posent vos clients. Vous recevez sous 48 h votre score sur 5, les noms cités à votre place, et l'erreur la plus grave que nous avons relevée.",
         "url": "https://studiopilote.com/#comment-ca-marche",
         "priceCurrency": "EUR",
         "price": "0",
@@ -108,6 +108,11 @@
       },
       {
         "@type": "Question",
+        "name": "Pourquoi pas un outil de suivi ?",
+        "acceptedAnswer": { "@type": "Answer", "text": "Un outil vous donne des courbes. Nous vous disons quoi corriger, et nous pouvons le faire pour vous." }
+      },
+      {
+        "@type": "Question",
         "name": "Pouvez-vous garantir que ChatGPT me recommandera ?",
         "acceptedAnswer": { "@type": "Answer", "text": "Non, et personne ne le peut : les réponses des IA changent d'une question à l'autre et d'un jour à l'autre. Nous vous montrons où vous en êtes, pourquoi, et ce qui a le plus de chances de faire bouger les choses." }
       },
@@ -140,8 +145,8 @@
       <nav class="site-nav" aria-label="Navigation principale">
         <ul>
           <li><a href="#comment-ca-marche">Comment ça marche</a></li>
-          <li><a href="#faq">FAQ</a></li>
           <li><a href="#a-propos">À propos</a></li>
+          <li><a href="#faq">FAQ</a></li>
         </ul>
         <a class="btn btn--primary btn--sm" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Score gratuit</a>
       </nav>
@@ -152,19 +157,109 @@
 
     <!-- 1. Haut de page -->
     <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="badge">Visibilité dans les assistants IA</p>
+          <h1>Soyez recommandé par ChatGPT.</h1>
+          <p class="hero__lead">Avant de choisir, vos clients demandent conseil à ChatGPT, Gemini ou Perplexity. Nous regardons ce que ces IA disent de vous, et nous vous disons quoi corriger pour qu'elles vous recommandent.</p>
+          <div class="hero__actions">
+            <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+            <a class="text-link" href="#comment-ca-marche">Voir comment ça marche</a>
+          </div>
+          <p class="hero__note">Sous 48&nbsp;h&nbsp;: votre score sur 5, les noms cités à votre place, et l'erreur la plus grave.</p>
+        </div>
+
+        <figure class="score-card" aria-label="Exemple fictif de score IA">
+          <p class="score-card__tag">Exemple</p>
+          <p class="score-card__name">Trattoria <span class="blur blur--a" aria-hidden="true"></span> · Lille</p>
+          <p class="score-card__score"><strong class="score-card__figure">1<span>/5</span></strong> <span class="score-card__sub">Citée dans 1 réponse sur 5</span></p>
+          <div class="score-card__block">
+            <p class="score-card__label">Cités à sa place&nbsp;:</p>
+            <ul class="score-card__list">
+              <li><span aria-hidden="true"><span class="blur blur--b"></span> · </span>3 fois</li>
+              <li><span aria-hidden="true"><span class="blur blur--c"></span> · </span>2 fois</li>
+            </ul>
+          </div>
+          <p class="score-card__error"><strong>Erreur relevée&nbsp;:</strong> ChatGPT la dit fermée le lundi. C'est faux.</p>
+          <p class="score-card__foot">Score IA · Studio Pilote</p>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 2. Comment ça marche -->
+    <section class="section on-gray" id="comment-ca-marche" aria-labelledby="etapes-titre">
       <div class="container">
-        <p class="badge">Visibilité dans les assistants IA</p>
-        <h1>Soyez recommandé par ChatGPT.</h1>
-        <p class="hero__lead">Avant de choisir, vos clients demandent conseil à ChatGPT, Gemini ou Perplexity. Nous regardons ce que ces IA disent de vous, et nous vous disons quoi corriger pour qu'elles vous recommandent.</p>
-        <div class="hero__actions">
-          <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
-          <a class="text-link" href="#comment-ca-marche">Voir comment ça marche</a>
+        <div class="section-head">
+          <h2 id="etapes-titre">Comment ça marche&nbsp;?</h2>
+          <p class="section-head__lead">Trois étapes. Vous pouvez vous arrêter à la première.</p>
+        </div>
+        <div class="plans">
+          <article class="plan">
+            <h3>Votre score IA</h3>
+            <p class="plan__price"><strong>Gratuit</strong></p>
+            <hr class="rule">
+            <div class="plan__body">
+              <p>Nous posons à ChatGPT 5 questions que se posent vos clients. Vous recevez sous 48&nbsp;h votre score sur 5, les noms cités à votre place, et l'erreur la plus grave que nous avons relevée.</p>
+              <p class="plan__note">Questions posées dans le vrai ChatGPT, pas simulées par un autre modèle. Chaque réponse est lue par un humain.</p>
+            </div>
+            <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score</a>
+          </article>
+
+          <article class="plan plan--featured">
+            <h3>Le diagnostic complet</h3>
+            <p class="plan__price"><strong>390&nbsp;€&nbsp;HT</strong>, livré en 5 jours ouvrés</p>
+            <hr class="rule">
+            <div class="plan__body">
+              <ul class="checklist">
+                <li>20 questions posées à ChatGPT, Gemini, Perplexity et Google</li>
+                <li>Qui est cité à votre place, et pourquoi</li>
+                <li>Les erreurs que les IA répètent sur vous</li>
+                <li>10 actions classées par impact</li>
+                <li>Un appel de 30 minutes pour tout vous expliquer</li>
+              </ul>
+              <p class="plan__guarantee"><strong>Garantie&nbsp;:</strong> si le diagnostic ne vous apporte pas au moins 5 actions concrètes et nouvelles, nous vous remboursons.</p>
+            </div>
+            <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Diagnostic%20IA">Demander mon diagnostic</a>
+          </article>
+
+          <article class="plan">
+            <h3>Les corrections</h3>
+            <p class="plan__price"><strong>Sur devis</strong></p>
+            <hr class="rule">
+            <div class="plan__body">
+              <p>Vous appliquez les actions vous-même, ou nous nous en chargeons&nbsp;: fiches Google et annuaires, FAQ, pages de votre site, ou refonte complète.</p>
+            </div>
+            <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Corrections">En parler</a>
+          </article>
+        </div>
+
+        <div class="limits">
+          <h3>Ce que le score mesure, et ses limites</h3>
+          <div class="limits__cols">
+            <div>
+              <h4>Ce qu'il mesure</h4>
+              <ul class="checklist">
+                <li>Sur 5 questions que se posent vos clients, combien de fois ChatGPT cite votre entreprise.</li>
+                <li>Qui il cite à votre place.</li>
+                <li>Ce qu'il dit de faux sur vous&nbsp;: horaires, prix, capacité, services.</li>
+              </ul>
+            </div>
+            <div>
+              <h4>Ses limites</h4>
+              <ul class="dashlist">
+                <li>Les réponses de ChatGPT varient d'un jour à l'autre et d'une personne à l'autre&nbsp;: le score est une photo, pas une moyenne.</li>
+                <li>Il ne couvre que ChatGPT. Le diagnostic complet ajoute Gemini, Perplexity et Google.</li>
+                <li>5 questions donnent une tendance, pas une mesure complète.</li>
+              </ul>
+            </div>
+          </div>
+          <p class="limits__method"><strong>Comment nous le faisons&nbsp;:</strong> les questions sont posées dans l'application ChatGPT, dans une discussion temporaire, sans mémoire ni historique, puis chaque réponse est lue une par une.</p>
         </div>
       </div>
     </section>
 
-    <!-- 2. Le problème -->
-    <section class="section section--after-hero" aria-labelledby="probleme-titre">
+    <!-- 3. Le problème -->
+    <section class="section" aria-labelledby="probleme-titre">
       <div class="container split">
         <div class="split__text">
           <h2 id="probleme-titre">L'IA ne donne pas dix liens. Elle cite quelques noms.</h2>
@@ -203,54 +298,6 @@
       </div>
     </section>
 
-    <!-- 3. Comment ça marche -->
-    <section class="section on-gray" id="comment-ca-marche" aria-labelledby="etapes-titre">
-      <div class="container">
-        <div class="section-head">
-          <h2 id="etapes-titre">Comment ça marche&nbsp;?</h2>
-          <p class="section-head__lead">Trois étapes. Vous pouvez vous arrêter à la première.</p>
-        </div>
-        <div class="plans">
-          <article class="plan">
-            <h3>Votre score IA</h3>
-            <p class="plan__price"><strong>Gratuit</strong></p>
-            <hr class="rule">
-            <div class="plan__body">
-              <p>Nous posons à ChatGPT 5 questions que se posent vos clients. Vous recevez sous 48&nbsp;h votre score sur 5, et les noms cités à votre place.</p>
-            </div>
-            <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score</a>
-          </article>
-
-          <article class="plan plan--featured">
-            <h3>Le diagnostic complet</h3>
-            <p class="plan__price"><strong>390&nbsp;€&nbsp;HT</strong>, livré en 5 jours ouvrés</p>
-            <hr class="rule">
-            <div class="plan__body">
-              <ul class="checklist">
-                <li>20 questions posées à ChatGPT, Gemini, Perplexity et Google</li>
-                <li>Qui est cité à votre place, et pourquoi</li>
-                <li>Les erreurs que les IA répètent sur vous</li>
-                <li>10 actions classées par impact</li>
-                <li>Un appel de 30 minutes pour tout vous expliquer</li>
-              </ul>
-              <p class="plan__guarantee"><strong>Garantie&nbsp;:</strong> si le diagnostic ne vous apporte pas au moins 5 actions concrètes et nouvelles, nous vous remboursons.</p>
-            </div>
-            <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Diagnostic%20IA">Demander mon diagnostic</a>
-          </article>
-
-          <article class="plan">
-            <h3>Les corrections</h3>
-            <p class="plan__price"><strong>Sur devis</strong></p>
-            <hr class="rule">
-            <div class="plan__body">
-              <p>Vous appliquez les actions vous-même, ou nous nous en chargeons&nbsp;: fiches Google et annuaires, FAQ, pages de votre site, ou refonte complète.</p>
-            </div>
-            <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Corrections">En parler</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <!-- 4. À propos -->
     <section class="section on-dark about" id="a-propos" aria-labelledby="apropos-titre">
       <div class="container">
@@ -283,6 +330,10 @@
           <details class="faq-item">
             <summary><h3>Quelle différence avec le référencement Google&nbsp;?</h3></summary>
             <p>Le référencement vous fait apparaître dans une liste de liens. Ici, l'objectif est que l'assistant vous recommande directement dans sa réponse. Les deux se complètent.</p>
+          </details>
+          <details class="faq-item">
+            <summary><h3>Pourquoi pas un outil de suivi&nbsp;?</h3></summary>
+            <p>Un outil vous donne des courbes. Nous vous disons quoi corriger, et nous pouvons le faire pour vous.</p>
           </details>
           <details class="faq-item">
             <summary><h3>Pouvez-vous garantir que ChatGPT me recommandera&nbsp;?</h3></summary>
