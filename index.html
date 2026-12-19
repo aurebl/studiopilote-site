@@ -157,80 +157,45 @@
 
     <!-- 1. Haut de page -->
     <section class="hero">
-      <div class="container hero__grid">
-        <div class="hero__text">
-          <p class="badge">Visibilité dans les assistants IA</p>
-          <h1>Soyez recommandé par ChatGPT.</h1>
-          <p class="hero__lead">Avant de choisir, vos clients demandent conseil à ChatGPT, Gemini ou Perplexity. Nous regardons ce que ces IA disent de vous, et nous vous disons quoi corriger pour qu'elles vous recommandent.</p>
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
-            <a class="text-link" href="#comment-ca-marche">Voir comment ça marche</a>
-          </div>
-          <p class="hero__note">Sous 48&nbsp;h&nbsp;: votre score sur 5, les noms cités à votre place, et l'erreur la plus grave.</p>
+      <div class="container">
+        <p class="badge">Visibilité dans les assistants IA</p>
+        <h1>Soyez recommandé par ChatGPT.</h1>
+        <p class="hero__lead">Avant de choisir, vos clients demandent conseil à ChatGPT, Gemini ou Perplexity. Nous regardons ce que ces IA disent de vous, et nous vous disons quoi corriger pour qu'elles vous recommandent.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+          <a class="text-link" href="#comment-ca-marche">Voir comment ça marche</a>
         </div>
-
-        <figure class="score-card" aria-label="Exemple fictif de score IA">
-          <p class="score-card__tag">Exemple</p>
-          <p class="score-card__name">Trattoria <span class="blur blur--a" aria-hidden="true"></span> · Lille</p>
-          <p class="score-card__score"><strong class="score-card__figure">1<span>/5</span></strong> <span class="score-card__sub">Citée dans 1 réponse sur 5</span></p>
-          <div class="score-card__block">
-            <p class="score-card__label">Cités à sa place&nbsp;:</p>
-            <ul class="score-card__list">
-              <li><span aria-hidden="true"><span class="blur blur--b"></span> · </span>3 fois</li>
-              <li><span aria-hidden="true"><span class="blur blur--c"></span> · </span>2 fois</li>
-            </ul>
-          </div>
-          <p class="score-card__error"><strong>Erreur relevée&nbsp;:</strong> ChatGPT la dit fermée le lundi. C'est faux.</p>
-          <p class="score-card__foot">Score IA · Studio Pilote</p>
-        </figure>
       </div>
     </section>
 
-    <!-- 2. Comment ça marche -->
-    <section class="section on-gray" id="comment-ca-marche" aria-labelledby="etapes-titre">
+    <!-- 2. Votre score IA, en exemple -->
+    <section class="section section--after-hero" id="exemple-score" aria-labelledby="score-titre">
       <div class="container">
-        <div class="section-head">
-          <h2 id="etapes-titre">Comment ça marche&nbsp;?</h2>
-          <p class="section-head__lead">Trois étapes. Vous pouvez vous arrêter à la première.</p>
-        </div>
-        <div class="plans">
-          <article class="plan">
-            <h3>Votre score IA</h3>
-            <p class="plan__price"><strong>Gratuit</strong></p>
-            <hr class="rule">
-            <div class="plan__body">
-              <p>Nous posons à ChatGPT 5 questions que se posent vos clients. Vous recevez sous 48&nbsp;h votre score sur 5, les noms cités à votre place, et l'erreur la plus grave que nous avons relevée.</p>
-              <p class="plan__note">Questions posées dans le vrai ChatGPT, pas simulées par un autre modèle. Chaque réponse est lue par un humain.</p>
+        <div class="split split--score">
+          <div class="split__text">
+            <h2 id="score-titre">Ce que ChatGPT dit de vous, en un score.</h2>
+            <p>Nous posons à ChatGPT 5 questions que se posent vos clients. Vous savez ensuite combien de fois il vous cite, qui il cite à votre place, et ce qu'il dit de faux sur vous.</p>
+            <p class="check-note">Questions posées dans le vrai ChatGPT, pas simulées par un autre modèle. Chaque réponse est lue par un humain.</p>
+            <div class="score-cta">
+              <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+              <p class="score-cta__note">Gratuit, sous 48&nbsp;h.</p>
             </div>
-            <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score</a>
-          </article>
+          </div>
 
-          <article class="plan plan--featured">
-            <h3>Le diagnostic complet</h3>
-            <p class="plan__price"><strong>390&nbsp;€&nbsp;HT</strong>, livré en 5 jours ouvrés</p>
-            <hr class="rule">
-            <div class="plan__body">
-              <ul class="checklist">
-                <li>20 questions posées à ChatGPT, Gemini, Perplexity et Google</li>
-                <li>Qui est cité à votre place, et pourquoi</li>
-                <li>Les erreurs que les IA répètent sur vous</li>
-                <li>10 actions classées par impact</li>
-                <li>Un appel de 30 minutes pour tout vous expliquer</li>
+          <figure class="score-card" aria-label="Exemple fictif de score IA">
+            <p class="score-card__tag">Exemple</p>
+            <p class="score-card__name">Trattoria <span class="blur blur--a" aria-hidden="true"></span> · Lille</p>
+            <p class="score-card__score"><strong class="score-card__figure">1<span>/5</span></strong> <span class="score-card__sub">Citée dans 1 réponse sur 5</span></p>
+            <div class="score-card__block">
+              <p class="score-card__label">Cités à sa place&nbsp;:</p>
+              <ul class="score-card__list">
+                <li><span aria-hidden="true"><span class="blur blur--b"></span> · </span>3 fois</li>
+                <li><span aria-hidden="true"><span class="blur blur--c"></span> · </span>2 fois</li>
               </ul>
-              <p class="plan__guarantee"><strong>Garantie&nbsp;:</strong> si le diagnostic ne vous apporte pas au moins 5 actions concrètes et nouvelles, nous vous remboursons.</p>
             </div>
-            <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Diagnostic%20IA">Demander mon diagnostic</a>
-          </article>
-
-          <article class="plan">
-            <h3>Les corrections</h3>
-            <p class="plan__price"><strong>Sur devis</strong></p>
-            <hr class="rule">
-            <div class="plan__body">
-              <p>Vous appliquez les actions vous-même, ou nous nous en chargeons&nbsp;: fiches Google et annuaires, FAQ, pages de votre site, ou refonte complète.</p>
-            </div>
-            <a class="btn btn--light" href="mailto:aurelien@studiopilote.com?subject=Corrections">En parler</a>
-          </article>
+            <p class="score-card__error"><strong>Erreur relevée&nbsp;:</strong> ChatGPT la dit fermée le lundi. C'est faux.</p>
+            <p class="score-card__foot">Score IA · Studio Pilote</p>
+          </figure>
         </div>
 
         <div class="limits">
@@ -258,7 +223,42 @@
       </div>
     </section>
 
-    <!-- 3. Le problème -->
+    <!-- 3. Comment ça marche -->
+    <section class="section on-gray" id="comment-ca-marche" aria-labelledby="etapes-titre">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="etapes-titre">Comment ça marche&nbsp;?</h2>
+          <p class="section-head__lead">Trois étapes. Vous pouvez vous arrêter à la première.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <p class="step__num" aria-hidden="true">1.</p>
+            <h3>Le score IA</h3>
+            <p class="step__tag">Gratuit · sous 48&nbsp;h</p>
+            <p>Nous posons 5 questions à ChatGPT et vous envoyons votre score sur 5, les noms cités à votre place et l'erreur la plus grave.</p>
+          </li>
+          <li class="step">
+            <p class="step__num" aria-hidden="true">2.</p>
+            <h3>Le diagnostic complet</h3>
+            <p class="step__tag">390&nbsp;€&nbsp;HT · 5 jours ouvrés</p>
+            <p>20 questions posées à ChatGPT, Gemini, Perplexity et Google. Vous savez qui est cité à votre place et pourquoi, et vous recevez 10 actions classées par impact, expliquées pendant un appel de 30 minutes.</p>
+            <p class="step__note">Remboursé si le diagnostic ne vous apporte pas au moins 5 actions concrètes et nouvelles.</p>
+          </li>
+          <li class="step">
+            <p class="step__num" aria-hidden="true">3.</p>
+            <h3>La mise en œuvre</h3>
+            <p class="step__tag">Sur devis</p>
+            <p>Vous appliquez les actions vous-même, ou nous nous en chargeons&nbsp;: fiches Google et annuaires, FAQ, pages de votre site, ou refonte complète.</p>
+          </li>
+        </ol>
+        <div class="steps__actions">
+          <a class="btn btn--primary" href="mailto:aurelien@studiopilote.com?subject=Score%20IA%20gratuit&amp;body=Nom%20de%20mon%20entreprise%20%3A%20%0D%0AVille%20%3A%20%0D%0ASite%20web%20%3A%20">Recevoir mon score gratuit</a>
+          <a class="text-link" href="mailto:aurelien@studiopilote.com?subject=Diagnostic%20IA">ou demander directement le diagnostic</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Le problème -->
     <section class="section" aria-labelledby="probleme-titre">
       <div class="container split">
         <div class="split__text">
@@ -298,7 +298,7 @@
       </div>
     </section>
 
-    <!-- 4. À propos -->
+    <!-- 5. À propos -->
     <section class="section on-dark about" id="a-propos" aria-labelledby="apropos-titre">
       <div class="container">
         <img class="about__photo"
@@ -316,7 +316,7 @@
       </div>
     </section>
 
-    <!-- 5. Questions fréquentes -->
+    <!-- 6. Questions fréquentes -->
     <section class="section" id="faq" aria-labelledby="faq-titre">
       <div class="container">
         <div class="section-head">
@@ -355,7 +355,7 @@
       </div>
     </section>
 
-    <!-- 6. Appel final -->
+    <!-- 7. Appel final -->
     <section class="section on-dark cta" aria-labelledby="contact-titre">
       <div class="container">
         <div class="section-head">
