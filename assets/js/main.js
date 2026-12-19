@@ -12,10 +12,17 @@
     button.textContent = link.textContent;
     link.replaceWith(button);
 
+    // Une adresse de site doit contenir un point et aucun espace : « monrestaurant.fr », « https://www.monrestaurant.fr ».
+    const input = form.querySelector('input');
+    input.addEventListener('input', () => {
+      const value = input.value.trim();
+      input.setCustomValidity(!value || /^[^\s.]+(\.[^\s.]+)+\/?\S*$/.test(value.replace(/^https?:\/\//i, ''))
+        ? '' : "Indiquez l'adresse de votre site, par exemple : monrestaurant.fr");
+    });
+
     form.addEventListener('submit', (event) => {
       event.preventDefault();
-      const [nom, ville] = [...form.querySelectorAll('input')].map((input) => input.value.trim());
-      const body = `Nom de mon entreprise : ${nom}\r\nVille : ${ville}\r\nSite web : `;
+      const body = `Site web : ${input.value.trim()}`;
       location.href = 'mailto:aurelien@studiopilote.com?subject=' +
         encodeURIComponent('Score IA gratuit') + '&body=' + encodeURIComponent(body);
       form.querySelector('.score-form__done').hidden = false;
