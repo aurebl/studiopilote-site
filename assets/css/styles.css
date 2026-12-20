@@ -318,16 +318,49 @@ strong { font-weight: var(--fw-semibold); }
 /* ---------- Badge ---------- */
 
 .badge {
-  display: inline-block;
-  padding: 5px 14px;
-  border: 1px solid transparent;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 11px 6px 15px;
   border-radius: var(--radius-pill);
-  background:
-    linear-gradient(var(--color-white), var(--color-white)) padding-box,
-    var(--gradient-pastel) border-box;
+  background: var(--color-zinc-100);
   font-size: var(--fs-small);
   font-weight: var(--fw-medium);
   line-height: 1.5;
+}
+
+/* Icône qui alterne ChatGPT, Claude, Gemini toutes les 2,5 s : chacune arrive en tournant
+   depuis un léger flou, puis repart de la même façon pendant que la suivante apparaît. */
+.badge__ai {
+  position: relative;
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+
+.badge__ai-icon {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  animation: badge-ai 7.5s cubic-bezier(.2, .7, .2, 1) infinite both;
+}
+
+.badge__ai-icon--claude { animation-delay: 2.5s; }
+.badge__ai-icon--gemini { animation-delay: 5s; }
+
+@keyframes badge-ai {
+  0%   { opacity: 0; transform: scale(.4) rotate(-90deg); filter: blur(3px); }
+  8%   { opacity: 1; transform: none; filter: blur(0); }
+  31%  { opacity: 1; transform: none; filter: blur(0); }
+  39%  { opacity: 0; transform: scale(.4) rotate(90deg); filter: blur(3px); }
+  100% { opacity: 0; transform: scale(.4) rotate(90deg); filter: blur(3px); }
+}
+
+/* Sans animation : le logo de ChatGPT reste affiché */
+@media (prefers-reduced-motion: reduce) {
+  .badge__ai-icon--chatgpt { opacity: 1; }
 }
 
 /* ---------- Haut de page ---------- */
@@ -438,7 +471,7 @@ strong { font-weight: var(--fw-semibold); }
 .score-form__input:focus,
 .score-form__input:focus-visible { outline: none; }
 
-.score-form__submit { flex: none; height: 56px; padding-block: 0; }
+.score-form__submit { flex: none; height: 56px; padding-block: 0; white-space: nowrap; }
 
 .score-form__note,
 .score-form__done {
@@ -1311,4 +1344,5 @@ main:not(:has(.cta)) + .site-footer .container { padding-top: 56px; }
   :root { --gutter: 16px; }
   .site-header .logo img { width: 96px; height: auto; }
   .site-header .btn--sm { padding: 7px 12px; font-size: 13px; }
+  .score-form__submit { padding-inline: 16px; font-size: 15px; }
 }
